@@ -1,0 +1,8 @@
+WEBSITE TRƯƠNG BẢO QUỲNH — PHIÊN BẢN MƠ MỘNG
+
+Mở index.html bằng trình duyệt hoặc Dreamweaver.
+Các trang: index.html (Trang chủ), sothich.html (Góc cảm hứng), loinhan.html (Lời nhắn).
+CSS: css/style.css. Ảnh do bạn cung cấp: images/goc_binh_yen.jpg.
+Không chứa email, số điện thoại, địa chỉ hay thông tin cá nhân khác.
+Có dùng font Google (Playfair Display, DM Sans), nhưng nếu không có mạng sẽ tự dùng Georgia/Arial.
+Đăng web: giữ nguyên cấu trúc thư mục và tải toàn bộ các file lên cùng một thư mục máy chủ.
